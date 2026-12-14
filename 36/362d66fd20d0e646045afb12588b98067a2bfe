@@ -1,0 +1,23 @@
+docs/integrations/engines/azuresql.md
+  s_53855e7ca7cadc::t_a7fc53a7cc5764 51,55-56
+docs/integrations/engines/fabric.md
+  s_53855e7ca7cadc::t_4f6bd5a3049137 51-52
+docs/integrations/engines/mssql.md
+  s_53855e7ca7cadc::t_dd0df65a952292 80,84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "36362d66fd20d0e646045afb12588b98067a2bfe",
+  "prompts": {},
+  "sessions": {
+    "s_53855e7ca7cadc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee639aca-aead-47bf-aa58-482953ee7422",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
